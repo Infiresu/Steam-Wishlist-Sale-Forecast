@@ -2,7 +2,7 @@
 
 A [Millennium](https://steambrew.app/) plugin for the Steam client. Open any Steam wishlist, yours or a friend's, and see **how much the whole list is likely to cost at the next seasonal Steam sale**.
 
-<img width="476" height="1111" alt="panel" src="https://github.com/user-attachments/assets/a82e4b98-50ee-4d44-b158-766650c71089" />
+<img width="477" height="1104" alt="image" src="https://github.com/user-attachments/assets/2867958a-b06b-438d-bdc1-1257afaff830" />
 
 ## Disclaimer about AI
 AI was actively used in the development process. 
