@@ -2,6 +2,8 @@
 
 A [Millennium](https://steambrew.app/) plugin for the Steam client. Open any Steam wishlist, yours or a friend's, and see **how much the whole list is likely to cost at the next seasonal Steam sale**.
 
+Also available for [Firefox](https://addons.mozilla.org/ru/firefox/addon/wishlist-sale-forecast/) and Chromium browsers.
+
 <img width="477" height="1104" alt="image" src="https://github.com/user-attachments/assets/2867958a-b06b-438d-bdc1-1257afaff830" />
 
 ## Disclaimer about AI
