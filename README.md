@@ -4,7 +4,7 @@ A [Millennium](https://steambrew.app/) plugin for the Steam client. Open any Ste
 
 Also available for [Firefox](https://addons.mozilla.org/ru/firefox/addon/wishlist-sale-forecast/) and Chromium browsers.
 
-<img width="1199" height="1135" alt="изображение" src="https://github.com/user-attachments/assets/6df3f96a-cd33-4075-8ea5-2a419aa535ec" />
+<img width="1103" height="1037" alt="изображение" src="https://github.com/user-attachments/assets/eb7a7d65-2940-4586-9988-279725e2840a" />
 
 
 ## Disclaimer about AI
